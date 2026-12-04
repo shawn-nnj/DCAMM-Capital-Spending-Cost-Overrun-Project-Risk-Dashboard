@@ -18,8 +18,6 @@ A data cleaning, modelling and Power BI project on capital construction spending
 
 The two payment files are stacked, then joined to the project attributes on project ID.
 
-*Add the original source of the data and any licence terms here.*
-
 ## Pipeline (`DCAMM_DATA.ipynb`)
 
 Written in Python (pandas) and run in Google Colab.
@@ -60,12 +58,6 @@ Built in Power BI, using the cleaned table as its single data source. The main *
 
 The file also has separate single-chart pages for the main visuals.
 
-*Add screenshots of the dashboard here, for example `docs/dashboard.png`.*
-
-## Key findings
-
-*Add two or three findings here, for example the year with the highest overrun, the period with the most spending, or the projects that sit highest on the risk matrix.*
-
 ## How to reproduce
 
 1. Open `DCAMM_DATA.ipynb` in Google Colab, or locally in Jupyter.
@@ -79,8 +71,7 @@ Requirements: Python 3.10+, pandas, openpyxl, scikit-learn, matplotlib and seabo
 
 - Missing values are filled with the mode or median, which keeps the rows but can hide real gaps. Columns that were mostly missing were removed.
 - The model uses many fields as inputs, including administrative identifiers, so its score should be read as a benchmark, not as a forecasting tool.
-- The raw data files are not included in this repository.
 
 ## Author
 
-[Your name] · [LinkedIn or email]
+Shawn Njoroge · Email: shwnnjrg@gmail.com . LinkedIn: www.linkedin.com/in/shawn-njoroge 
