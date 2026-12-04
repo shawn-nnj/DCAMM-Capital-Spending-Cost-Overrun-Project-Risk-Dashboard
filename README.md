@@ -58,15 +58,6 @@ Built in Power BI, using the cleaned table as its single data source. The main *
 
 The file also has separate single-chart pages for the main visuals.
 
-## How to reproduce
-
-1. Open `DCAMM_DATA.ipynb` in Google Colab, or locally in Jupyter.
-2. Upload the three Excel files when prompted, and update the file paths in the first cells if needed.
-3. Run all cells to produce `Fully_Cleaned_Dataset.csv`.
-4. Open `DCAMM_Dashboard.pbix` in Power BI Desktop, point the data source at the new CSV, and refresh.
-
-Requirements: Python 3.10+, pandas, openpyxl, scikit-learn, matplotlib and seaborn, plus Power BI Desktop.
-
 ## Limitations
 
 - Missing values are filled with the mode or median, which keeps the rows but can hide real gaps. Columns that were mostly missing were removed.
